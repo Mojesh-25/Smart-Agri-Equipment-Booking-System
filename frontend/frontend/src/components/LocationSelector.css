@@ -1,0 +1,370 @@
+/* =========================
+   PAGE
+========================= */
+
+.equipment-detail-page {
+  min-height: 100vh;
+  background: #f5f7fa;
+  padding: 30px 0;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+  width: 95%;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.detail-main {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   HERO IMAGE
+========================= */
+
+.equipment-hero {
+  width: 100%;
+  height: 350px;
+  background: linear-gradient(135deg, #eef5ee, #d8f0dc);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+.equipment-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.equipment-icon-large {
+  font-size: 120px;
+}
+
+/* =========================
+   INFO
+========================= */
+
+.equipment-info {
+  padding: 30px;
+}
+
+.equipment-type-badge {
+  display: inline-block;
+  background: #2e7d32;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-transform: capitalize;
+}
+
+.equipment-info h1 {
+  font-size: 34px;
+  color: #1b4332;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   OWNER
+========================= */
+
+.owner-info {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 20px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+}
+
+.owner-phone {
+  background: #f1f8f2;
+  padding: 6px 12px;
+  border-radius: 10px;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.description {
+  margin-bottom: 25px;
+}
+
+.description h3 {
+  margin-bottom: 10px;
+  color: #1b4332;
+}
+
+.description p {
+  line-height: 1.7;
+  color: #555;
+}
+
+/* =========================
+   SPECS
+========================= */
+
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.spec-item {
+  background: #f9fbfc;
+  border-radius: 14px;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  transition: 0.3s;
+}
+
+.spec-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+.spec-label {
+  font-size: 14px;
+  color: #777;
+}
+
+.spec-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+/* =========================
+   PRICING RULES
+========================= */
+
+.pricing-info {
+  background: #f7fff8;
+  border: 1px solid #d7f1dd;
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.pricing-info h3 {
+  margin-bottom: 15px;
+  color: #1b4332;
+}
+
+.pricing-info ul {
+  padding-left: 20px;
+}
+
+.pricing-info li {
+  margin-bottom: 10px;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.detail-sidebar {
+  position: sticky;
+  top: 90px;
+}
+
+/* =========================
+   LOGIN PROMPT
+========================= */
+
+.login-prompt {
+  background: white;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-prompt h3 {
+  color: #1b4332;
+}
+
+.login-prompt p {
+  color: #666;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-primary {
+  background: #2e7d32;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #256628;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #2e7d32;
+  color: #2e7d32;
+}
+
+.btn-outline:hover {
+  background: #2e7d32;
+  color: white;
+}
+
+/* =========================
+   LOADING
+========================= */
+
+.loading-container {
+  height: 70vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner {
+  width: 60px;
+  height: 60px;
+
+  border: 6px solid #e5e7eb;
+  border-top: 6px solid #2e7d32;
+
+  border-radius: 50%;
+
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================
+   ERROR PAGE
+========================= */
+
+.error-page {
+  min-height: 70vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+
+  text-align: center;
+}
+
+.error-page h2 {
+  color: #c62828;
+}
+
+.error-page p {
+  color: #666;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-sidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .equipment-info {
+    padding: 20px;
+  }
+
+  .equipment-info h1 {
+    font-size: 26px;
+  }
+
+  .specs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .equipment-hero {
+    height: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .equipment-info h1 {
+    font-size: 22px;
+  }
+
+  .owner-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

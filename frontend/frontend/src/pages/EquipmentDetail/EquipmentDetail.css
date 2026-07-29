@@ -1,0 +1,153 @@
+/* frontend/src/pages/EquipmentDetail/EquipmentDetail.css */
+
+.equipment-detail-page {
+  padding: 2rem 0;
+  min-height: calc(100vh - 70px);
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 2rem;
+}
+
+/* LEFT SIDE */
+.equipment-hero {
+  height: 380px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.equipment-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.equipment-icon-large {
+  font-size: 6rem;
+}
+
+.equipment-info {
+  margin-top: 1.5rem;
+}
+
+.equipment-type-badge {
+  background: #2e7d32;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.equipment-info h1 {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.owner-info {
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.owner-phone {
+  margin-left: 10px;
+  color: #2e7d32;
+}
+
+.description {
+  margin-bottom: 1.5rem;
+}
+
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.spec-item {
+  background: #f5f5f5;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.spec-label {
+  font-size: 12px;
+  color: #777;
+}
+
+.spec-value {
+  font-size: 16px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* PRICING */
+.pricing-info {
+  margin-top: 1.5rem;
+  background: #fff3e0;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.pricing-info h3 {
+  margin-bottom: 10px;
+}
+
+.pricing-info ul {
+  padding-left: 18px;
+}
+
+/* RIGHT SIDEBAR */
+.detail-sidebar {
+  position: sticky;
+  top: 20px;
+}
+
+.login-prompt {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-prompt h3 {
+  margin-bottom: 10px;
+}
+
+.login-prompt p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.login-prompt .btn {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+/* ERROR */
+.error-page {
+  text-align: center;
+  padding: 4rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-sidebar {
+    position: static;
+  }
+
+  .equipment-hero {
+    height: 250px;
+  }
+}
